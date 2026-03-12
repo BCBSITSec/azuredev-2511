@@ -1,0 +1,2 @@
+anthropic
+ansible-core~=2.17.0
